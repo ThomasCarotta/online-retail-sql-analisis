@@ -1,0 +1,3 @@
+# Datos del dataset (pesan más de 90 MB; se descargan desde UCI)
+datos/
+*.csv
